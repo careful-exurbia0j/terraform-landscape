@@ -6,6 +6,13 @@
 Terraform Landscape is a tool for reformatting the output of `terraform plan`
 to be easier to read and understand.
 
+## Local Development Setup
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/careful-exurbia0j/terraform-landscape.git
+   cd terraform-landscape
+
 #### Before
 <img src="./doc/before.png" width="65%" alt="Original Terraform plan output" />
 
